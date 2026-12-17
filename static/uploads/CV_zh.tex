@@ -18,9 +18,9 @@
 \usepackage{tikz}
 \newsavebox{\headerbox}
 % 论文条目之间的间距（模板里 \parskip 在两栏中不起作用，改用显式 \vspace）
-\newlength{\pubgap}\setlength{\pubgap}{0.45em}
+\newlength{\pubgap}\setlength{\pubgap}{0.15em}
 % 节标题前的间距（titlesec 的节前距在两栏里不起作用，改用显式 \vspace*）
-\newlength{\secgap}\setlength{\secgap}{0.8em}
+\newlength{\secgap}\setlength{\secgap}{0.4em}
 % 左栏的整段文字（Interests 简介、Hobbies）：两端对齐并允许连字符断词，
 % 免得窄栏里右边缘参差不齐；列表式的短行仍沿用左栏的左对齐、不断词。
 \newcommand{\leftpara}[1]{{\rightskip=0pt\relax\parfillskip=0pt plus 1fil\relax\hyphenpenalty=1500\relax\exhyphenpenalty=1500\relax\tolerance=4000\relax\emergencystretch=2em\relax #1\par}}
@@ -211,6 +211,13 @@ English & Professional \\
 Russian & Elementary \\
 \end{tabular*}}
 
+% --- 学术服务 ---
+\vspace*{\secgap}
+\section{Reviewing}
+{\color{DescriptionGray}
+\leftpara{NeurIPS、ICLR、AAAI、\\ \textit{Discrete Applied Mathematics}}
+}
+
 % --- 兴趣 ---
 \vspace*{\secgap}
 \section{Hobbies}
@@ -227,6 +234,12 @@ Russian & Elementary \\
 \begingroup
 \hyphenpenalty=200\relax\exhyphenpenalty=200\relax\tolerance=1000\relax\emergencystretch=1em\relax\spaceskip=0.3333em plus 0.1667em minus 0.15em\relax
 
+\textbf{Sichen Wang}, An Yan, Yuan Shao, Surong Huang, Xiaoying Tang.\ \textit{The Minimax Rate of Online Isotonic Regression}.\ \href{https://openreview.net/forum?id=30PUC2sxCa}{\textcolor{VenueColor}{ICLR~2027}}.
+\par\vspace{\pubgap}
+\textbf{Sichen Wang}.\ \textit{Walk Counts and the Depth of Graph Neural Networks}.\ \href{https://openreview.net/forum?id=cFWYzh6OkV}{\textcolor{VenueColor}{ICLR~2027}}.
+\par\vspace{\pubgap}
+\textbf{Sichen Wang}, Siyuan Xu.\ \textit{The Law of the Perturbed Optimizer}.\ \href{https://openreview.net/forum?id=Gfm57fS2vV}{\textcolor{VenueColor}{ICLR~2027}}.
+\par\vspace{\pubgap}
 \textbf{Sichen Wang}.\ \href{https://sichenwang.com/publications/online-isotonic-regression/}{\textit{The Minimax Rate of Online Isotonic Regression on Product Orders}}.\ \href{https://openreview.net/forum?id=OZYmFCFi3w}{\textcolor{VenueColor}{NeurIPS 2026}}.
 \par\vspace{\pubgap}
 \textbf{Sichen Wang}, Zhipeng Lu.\ \href{https://sichenwang.com/publications/implicit-midpoint-langevin/}{\textit{Preconditioned Implicit Midpoint Langevin Sampling for Non-Smooth Bayesian Imaging}}.\ \href{https://openreview.net/forum?id=6vWdtoSoVB}{\textcolor{VenueColor}{NeurIPS 2026}}.
@@ -254,7 +267,7 @@ Russian & Elementary \\
 \endgroup
 
 % --- 获奖 ---
-\renewcommand{\arraystretch}{1.25}
+\renewcommand{\arraystretch}{1.0}
 \vspace*{\secgap}
 \section{Awards}
 \begin{tabular*}{\linewidth}{@{}l @{\extracolsep{\fill}} >{\raggedleft\arraybackslash}p{1.8cm}@{\hspace{-0.15em}} r@{}}

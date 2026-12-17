@@ -65,7 +65,7 @@ assets/js/hb-citation.js
 
 ## 简历
 
-`static/uploads/CV_zh.tex`（中文，A4）/ `CV_en.tex`（英文，US Letter，供美国申请），XeLaTeX。
+`static/uploads/CV_zh.tex`（中文）/ `CV_en.tex`（英文），都是 A4，XeLaTeX。两版右栏都写到了页底，加内容前先看能否放下；放不下时可调 `\pubgap`、`\secgap` 与奖项表格的 `\arraystretch`。
 论文条目的顺序与网站 Publications 页一致；已录用的只写会议名（深红色 `VenueColor`、不加粗，
 链接到会议的论文页），预印本写 arXiv 号（链接到 arXiv）。顶栏第一行是个人网站 · github.com/sichen-wang ·
 ORCID 编号，第二行是两个邮箱和 LinkedIn（都显示可读文字，印出来也看得见；行宽不能长到被右侧照片挡住）。
